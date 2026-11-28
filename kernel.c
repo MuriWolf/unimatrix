@@ -6,6 +6,8 @@
   Murillo Pinheiro de Oliveira              1999341
   Diego Bernardo Artero 					1989361
   Gustavo Marques Martins 					1992106
+  Kaike Renan de Almeida 					1994836
+  Lucas Spila Sereno 						1996727 
 */
 
 #include "stdbool.h"
