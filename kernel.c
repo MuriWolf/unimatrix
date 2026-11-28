@@ -4,6 +4,8 @@
   INTEGRANTES:
   Nome                                      RA
   Murillo Pinheiro de Oliveira              1999341
+  Diego Bernardo Artero 					1989361
+  Gustavo Marques Martins 					1992106
 */
 
 #include "stdbool.h"
